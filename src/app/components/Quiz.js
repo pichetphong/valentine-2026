@@ -30,8 +30,8 @@ export default function StageQuiz({ onComplete }) {
   const correctIdx = questions[currentQ].correct;
 
   return (
-    <div className="w-full max-w-lg relative p-6 pt-16">
-      <div className="absolute top-4 right-4 flex flex-col gap-3">
+    <div className="w-full max-w-lg p-4 flex flex-col gap-4">
+      <div className="w-full flex flex-col items-end gap-2 mb-2 border-b pb-4 border-yellow-100/50">
         <div className="flex items-center gap-3">
           <img
             src="/images/mew.jpg"
@@ -55,8 +55,8 @@ export default function StageQuiz({ onComplete }) {
         </div>
       </div>
 
-      <div className="text-center mt-4">
-        <h2 className="text-lg font-bold text-yellow-600">
+      <div className="text-center">
+        <h2 className="text-lg font-bold text-yellow-600 mb-6">
           ใครรักมากกว่า? ({currentQ + 1} / {questions.length})
         </h2>
 
