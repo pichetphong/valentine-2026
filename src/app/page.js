@@ -1,7 +1,29 @@
+'use client';
+
+import { useState } from 'react';
+import Intro from './components/Intro';
+// import Quiz from './components/Quiz';
+// import Success from './components/Success';
+import { AnimatePresence, motion } from 'framer-motion';
+
 export default function Home() {
+  const [stage, setStage] = useState('intro');
+
   return (
-    <>
-      <h1>Hello World</h1>
-    </>
+    <main className="flex min-h-screen flex-col items-center justify-center bg-yellow-50 p-4 overflow-hidden">
+      <AnimatePresence mode="wait">
+        {stage === 'intro' && (
+          <motion.div
+            key="intro"
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            exit={{ opacity: 0, y: -20 }}
+            className="w-full max-w-md"
+          >
+            <Intro onNext={() => setStage('quiz')} />
+          </motion.div>
+        )}
+      </AnimatePresence>
+    </main>
   );
 }
