@@ -2,7 +2,7 @@
 
 import { useState } from 'react';
 import Intro from './components/Intro';
-// import Quiz from './components/Quiz';
+import Quiz from './components/Quiz';
 // import Success from './components/Success';
 import { AnimatePresence, motion } from 'framer-motion';
 
@@ -21,6 +21,18 @@ export default function Home() {
             className="w-full max-w-md"
           >
             <Intro onNext={() => setStage('quiz')} />
+          </motion.div>
+        )}
+
+        {stage === 'quiz' && (
+          <motion.div
+            key="quiz"
+            initial={{ opacity: 0, x: 50 }}
+            animate={{ opacity: 1, x: 0 }}
+            exit={{ opacity: 0, x: -50 }}
+            className="w-full max-w-md"
+          >
+            <Quiz onComplete={() => setStage('success')} />
           </motion.div>
         )}
       </AnimatePresence>
