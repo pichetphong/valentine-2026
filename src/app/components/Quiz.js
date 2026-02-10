@@ -3,7 +3,7 @@ import { useState } from 'react';
 import { questions } from '@/app/data/questions.js';
 import { motion, AnimatePresence } from 'framer-motion';
 
-export default function StageQuiz({ onComplete }) {
+export default function Quiz({ onComplete }) {
   const [currentQ, setCurrentQ] = useState(0);
   const [scores, setScores] = useState({ me: 0, you: 0 });
   const [selectedIdx, setSelectedIdx] = useState(null);

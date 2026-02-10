@@ -3,7 +3,7 @@
 import { useState } from 'react';
 import Intro from './components/Intro';
 import Quiz from './components/Quiz';
-// import Success from './components/Success';
+import Success from './components/Success';
 import { AnimatePresence, motion } from 'framer-motion';
 
 export default function Home() {
@@ -33,6 +33,17 @@ export default function Home() {
             className="w-full max-w-md"
           >
             <Quiz onComplete={() => setStage('success')} />
+          </motion.div>
+        )}
+
+        {stage === 'success' && (
+          <motion.div
+            key="success"
+            initial={{ scale: 0.8, opacity: 0 }}
+            animate={{ scale: 1, opacity: 1 }}
+            className="w-full max-w-md"
+          >
+            <Success />
           </motion.div>
         )}
       </AnimatePresence>
