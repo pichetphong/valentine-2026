@@ -1,22 +1,22 @@
 export const questions = [
   {
-    question: 'A?',
-    options: ['A', 'B', 'C'],
-    correct: 1,
+    question: 'ใครเป็นคนจีบใครก่อน?',
+    options: ['กานต์', 'หมิว', 'พิเชฐพงศ์ แคสันเทียะ'],
+    correct: 2,
   },
   {
-    question: 'B?',
-    options: ['A', 'B', 'C'],
-    correct: 1,
+    question: 'วันครบรอบของเราคือวันที่เท่าไร?',
+    options: ['5', '9', '23', 'วันที่เค้าขอเธอเป็นแฟน <3'],
+    correct: 3,
   },
   {
-    question: 'C?',
-    options: ['A', 'B', 'C'],
-    correct: 1,
+    question: 'เค้ากับเธอรวมอายุกันได้เท่าไร?',
+    options: ['22 + 2 = 24', '23 + 24 = 47', '22 + 24 = 46'],
+    correct: 0,
   },
   {
-    question: 'D?',
-    options: ['A', 'B', 'C'],
-    correct: 1,
+    question: 'พันดีรักใครที่สุด?',
+    options: ['หมิว', 'แม่หมิว', 'ป๊าหมิว', 'เค้าเอง :D'],
+    correct: 3,
   },
 ];

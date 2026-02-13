@@ -34,7 +34,7 @@ export default function Success() {
 
       <div className="bg-white p-4 rounded-2xl shadow-lg rotate-2 mb-6 inline-block">
         <img
-          src="/images/mew.jpg"
+          src="/images/mew_b.jpeg"
           alt="Love"
           className="rounded-xl max-w-62.5 mx-auto"
         />

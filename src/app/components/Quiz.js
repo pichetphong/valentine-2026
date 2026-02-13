@@ -34,7 +34,7 @@ export default function Quiz({ onComplete }) {
       <div className="w-full flex flex-col items-end gap-2 mb-2 border-b pb-4 border-yellow-100/50">
         <div className="flex items-center gap-3">
           <img
-            src="/images/mew.jpg"
+            src="/images/mew_d.jpeg"
             alt="Mew"
             className="w-10 h-10 object-cover rounded-lg shadow-sm"
           />
@@ -45,7 +45,7 @@ export default function Quiz({ onComplete }) {
 
         <div className="flex items-center gap-3">
           <img
-            src="/images/mew.jpg"
+            src="/images/karn.jpeg"
             alt="Karn"
             className="w-10 h-10 object-cover rounded-lg shadow-sm"
           />
